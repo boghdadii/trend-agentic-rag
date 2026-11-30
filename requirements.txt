@@ -1,0 +1,9 @@
+langgraph
+langchain-ollama
+faiss-cpu
+sentence-transformers
+pandas
+numpy
+scipy
+matplotlib
+scikit-learn

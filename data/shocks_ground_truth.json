@@ -1,0 +1,142 @@
+[
+  {
+    "org_id": "Org_12",
+    "year": 2019,
+    "shock_val": -18.0,
+    "explained": true,
+    "cause": "major website replatforming failure that broke investor and media navigation"
+  },
+  {
+    "org_id": "Org_14",
+    "year": 2021,
+    "shock_val": 21.0,
+    "explained": true,
+    "cause": "launch of an industry-leading interactive ESG and sustainability data hub"
+  },
+  {
+    "org_id": "Org_17",
+    "year": 2022,
+    "shock_val": -16.5,
+    "explained": true,
+    "cause": "cybersecurity incident forcing temporary takedown of corporate newsroom and careers portal"
+  },
+  {
+    "org_id": "Org_19",
+    "year": 2023,
+    "shock_val": 19.5,
+    "explained": true,
+    "cause": "complete redesign of corporate digital estate with AI-ready search and structured investor tools"
+  },
+  {
+    "org_id": "Org_21",
+    "year": 2024,
+    "shock_val": -17.0,
+    "explained": true,
+    "cause": "post-merger brand consolidation that left legacy product and contact pages fragmented"
+  },
+  {
+    "org_id": "Org_23",
+    "year": 2020,
+    "shock_val": 16.0,
+    "explained": true,
+    "cause": "rapid pandemic stakeholder communications hub praised by journalists and jobseekers"
+  },
+  {
+    "org_id": "Org_25",
+    "year": 2022,
+    "shock_val": 18.0,
+    "explained": true,
+    "cause": "rollout of unified global careers platform and accessible customer support portal"
+  },
+  {
+    "org_id": "Org_27",
+    "year": 2023,
+    "shock_val": -15.5,
+    "explained": true,
+    "cause": "cost-cutting freeze that retired regional newsrooms and degraded search visibility"
+  },
+  {
+    "org_id": "Org_29",
+    "year": 2024,
+    "shock_val": 20.0,
+    "explained": true,
+    "cause": "executive-backed digital storytelling overhaul and real-time investor webcasting"
+  },
+  {
+    "org_id": "Org_31",
+    "year": 2018,
+    "shock_val": -16.0,
+    "explained": true,
+    "cause": "regulatory compliance lockout that stripped key society and governance disclosures"
+  },
+  {
+    "org_id": "Org_33",
+    "year": 2021,
+    "shock_val": -15.0,
+    "explained": true,
+    "cause": "botched CMS migration causing severe mobile usability and navigation regressions"
+  },
+  {
+    "org_id": "Org_35",
+    "year": 2025,
+    "shock_val": 18.5,
+    "explained": true,
+    "cause": "early adoption of machine-readable corporate content optimized for AI search assistants"
+  },
+  {
+    "org_id": "Org_37",
+    "year": 2020,
+    "shock_val": -17.5,
+    "explained": true,
+    "cause": "supply-chain crisis communications breakdown with outdated customer guidance"
+  },
+  {
+    "org_id": "Org_39",
+    "year": 2023,
+    "shock_val": 17.0,
+    "explained": true,
+    "cause": "acquisition of a digital-first subsidiary whose best practices were rolled out group-wide"
+  },
+  {
+    "org_id": "Org_41",
+    "year": 2024,
+    "shock_val": -16.0,
+    "explained": true,
+    "cause": "divestment of consumer division leaving broken customer journeys across flagship domains"
+  },
+  {
+    "org_id": "Org_15",
+    "year": 2022,
+    "shock_val": 19.0,
+    "explained": false,
+    "cause": null
+  },
+  {
+    "org_id": "Org_22",
+    "year": 2023,
+    "shock_val": -18.0,
+    "explained": false,
+    "cause": null
+  },
+  {
+    "org_id": "Org_30",
+    "year": 2024,
+    "shock_val": 17.5,
+    "explained": false,
+    "cause": null
+  },
+  {
+    "org_id": "Org_44",
+    "year": 2021,
+    "shock_val": -16.5,
+    "explained": false,
+    "cause": null
+  },
+  {
+    "org_id": "Org_48",
+    "year": 2025,
+    "shock_val": 18.0,
+    "explained": false,
+    "cause": null
+  }
+]

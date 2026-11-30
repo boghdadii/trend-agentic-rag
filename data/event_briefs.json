@@ -1,0 +1,482 @@
+[
+  {
+    "doc_id": "DOC_001",
+    "org_id": "Org_12",
+    "year": 2019,
+    "category": "org_shock",
+    "title": "Org_12 Corporate Digital Update (2019)",
+    "text": "In 2019, Org_12 experienced a sharp decline in its corporate digital communications performance following a major website replatforming failure that broke investor and media navigation."
+  },
+  {
+    "doc_id": "DOC_002",
+    "org_id": "Org_14",
+    "year": 2021,
+    "category": "org_shock",
+    "title": "Org_14 Corporate Digital Update (2021)",
+    "text": "In 2021, Org_14 experienced a surge in its corporate digital communications performance following a launch of an industry-leading interactive ESG and sustainability data hub."
+  },
+  {
+    "doc_id": "DOC_003",
+    "org_id": "Org_17",
+    "year": 2022,
+    "category": "org_shock",
+    "title": "Org_17 Corporate Digital Update (2022)",
+    "text": "In 2022, Org_17 experienced a sharp decline in its corporate digital communications performance following a cybersecurity incident forcing temporary takedown of corporate newsroom and careers portal."
+  },
+  {
+    "doc_id": "DOC_004",
+    "org_id": "Org_19",
+    "year": 2023,
+    "category": "org_shock",
+    "title": "Org_19 Corporate Digital Update (2023)",
+    "text": "In 2023, Org_19 experienced a surge in its corporate digital communications performance following a complete redesign of corporate digital estate with AI-ready search and structured investor tools."
+  },
+  {
+    "doc_id": "DOC_005",
+    "org_id": "Org_21",
+    "year": 2024,
+    "category": "org_shock",
+    "title": "Org_21 Corporate Digital Update (2024)",
+    "text": "In 2024, Org_21 experienced a sharp decline in its corporate digital communications performance following a post-merger brand consolidation that left legacy product and contact pages fragmented."
+  },
+  {
+    "doc_id": "DOC_006",
+    "org_id": "Org_23",
+    "year": 2020,
+    "category": "org_shock",
+    "title": "Org_23 Corporate Digital Update (2020)",
+    "text": "In 2020, Org_23 experienced a surge in its corporate digital communications performance following a rapid pandemic stakeholder communications hub praised by journalists and jobseekers."
+  },
+  {
+    "doc_id": "DOC_007",
+    "org_id": "Org_25",
+    "year": 2022,
+    "category": "org_shock",
+    "title": "Org_25 Corporate Digital Update (2022)",
+    "text": "In 2022, Org_25 experienced a surge in its corporate digital communications performance following a rollout of unified global careers platform and accessible customer support portal."
+  },
+  {
+    "doc_id": "DOC_008",
+    "org_id": "Org_27",
+    "year": 2023,
+    "category": "org_shock",
+    "title": "Org_27 Corporate Digital Update (2023)",
+    "text": "In 2023, Org_27 experienced a sharp decline in its corporate digital communications performance following a cost-cutting freeze that retired regional newsrooms and degraded search visibility."
+  },
+  {
+    "doc_id": "DOC_009",
+    "org_id": "Org_29",
+    "year": 2024,
+    "category": "org_shock",
+    "title": "Org_29 Corporate Digital Update (2024)",
+    "text": "In 2024, Org_29 experienced a surge in its corporate digital communications performance following a executive-backed digital storytelling overhaul and real-time investor webcasting."
+  },
+  {
+    "doc_id": "DOC_010",
+    "org_id": "Org_31",
+    "year": 2018,
+    "category": "org_shock",
+    "title": "Org_31 Corporate Digital Update (2018)",
+    "text": "In 2018, Org_31 experienced a sharp decline in its corporate digital communications performance following a regulatory compliance lockout that stripped key society and governance disclosures."
+  },
+  {
+    "doc_id": "DOC_011",
+    "org_id": "Org_33",
+    "year": 2021,
+    "category": "org_shock",
+    "title": "Org_33 Corporate Digital Update (2021)",
+    "text": "In 2021, Org_33 experienced a sharp decline in its corporate digital communications performance following a botched CMS migration causing severe mobile usability and navigation regressions."
+  },
+  {
+    "doc_id": "DOC_012",
+    "org_id": "Org_35",
+    "year": 2025,
+    "category": "org_shock",
+    "title": "Org_35 Corporate Digital Update (2025)",
+    "text": "In 2025, Org_35 experienced a surge in its corporate digital communications performance following a early adoption of machine-readable corporate content optimized for AI search assistants."
+  },
+  {
+    "doc_id": "DOC_013",
+    "org_id": "Org_37",
+    "year": 2020,
+    "category": "org_shock",
+    "title": "Org_37 Corporate Digital Update (2020)",
+    "text": "In 2020, Org_37 experienced a sharp decline in its corporate digital communications performance following a supply-chain crisis communications breakdown with outdated customer guidance."
+  },
+  {
+    "doc_id": "DOC_014",
+    "org_id": "Org_39",
+    "year": 2023,
+    "category": "org_shock",
+    "title": "Org_39 Corporate Digital Update (2023)",
+    "text": "In 2023, Org_39 experienced a surge in its corporate digital communications performance following a acquisition of a digital-first subsidiary whose best practices were rolled out group-wide."
+  },
+  {
+    "doc_id": "DOC_015",
+    "org_id": "Org_41",
+    "year": 2024,
+    "category": "org_shock",
+    "title": "Org_41 Corporate Digital Update (2024)",
+    "text": "In 2024, Org_41 experienced a sharp decline in its corporate digital communications performance following a divestment of consumer division leaving broken customer journeys across flagship domains."
+  },
+  {
+    "doc_id": "DOC_016",
+    "org_id": "INDUSTRY",
+    "year": 2020,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2020)",
+    "text": "Global pandemic shifts corporate websites toward crisis communications and remote stakeholder support."
+  },
+  {
+    "doc_id": "DOC_017",
+    "org_id": "INDUSTRY",
+    "year": 2021,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2021)",
+    "text": "Post-pandemic digital acceleration drives widespread upgrades in investor webcasts and careers portals."
+  },
+  {
+    "doc_id": "DOC_018",
+    "org_id": "INDUSTRY",
+    "year": 2022,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2022)",
+    "text": "New ESG and sustainability disclosure standards prompt companies to expand Serving Society sections."
+  },
+  {
+    "doc_id": "DOC_019",
+    "org_id": "INDUSTRY",
+    "year": 2023,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2023)",
+    "text": "Index composition shifts as several top-ranked legacy corporations exit the benchmark while newer emerging-market firms join."
+  },
+  {
+    "doc_id": "DOC_020",
+    "org_id": "INDUSTRY",
+    "year": 2024,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2024)",
+    "text": "Continued panel turnover in the benchmark lowers raw cross-sectional averages despite steady gains among continuing companies."
+  },
+  {
+    "doc_id": "DOC_021",
+    "org_id": "INDUSTRY",
+    "year": 2025,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2025)",
+    "text": "AI search optimization ('serving humans and machines') becomes a top priority across corporate digital teams."
+  },
+  {
+    "doc_id": "DOC_022",
+    "org_id": "INDUSTRY",
+    "year": 2018,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2018)",
+    "text": "GDPR rollout triggers widespread cookie-banner and privacy-policy updates across European corporate sites."
+  },
+  {
+    "doc_id": "DOC_023",
+    "org_id": "INDUSTRY",
+    "year": 2019,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2019)",
+    "text": "Mobile-first indexing pushes organizations to simplify corporate navigation and page speed."
+  },
+  {
+    "doc_id": "DOC_024",
+    "org_id": "INDUSTRY",
+    "year": 2017,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2017)",
+    "text": "Social media integration on corporate homepages matures across global blue-chip firms."
+  },
+  {
+    "doc_id": "DOC_025",
+    "org_id": "INDUSTRY",
+    "year": 2016,
+    "category": "industry_event",
+    "title": "Industry Benchmark Brief (2016)",
+    "text": "Baseline year for the 10-year longitudinal corporate digital communications benchmark."
+  },
+  {
+    "doc_id": "DOC_026",
+    "org_id": "Org_10",
+    "year": 2016,
+    "category": "routine",
+    "title": "Org_10 Routine Notice (2016)",
+    "text": "Org_10 published its routine quarterly earnings calendar in 2016 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_027",
+    "org_id": "Org_11",
+    "year": 2017,
+    "category": "routine",
+    "title": "Org_11 Routine Notice (2017)",
+    "text": "Org_11 maintained steady editorial cadence on its corporate blog throughout 2017."
+  },
+  {
+    "doc_id": "DOC_028",
+    "org_id": "Org_12",
+    "year": 2018,
+    "category": "routine",
+    "title": "Org_12 Routine Notice (2018)",
+    "text": "Org_12 renewed its standard web hosting and accessibility compliance certificate in 2018."
+  },
+  {
+    "doc_id": "DOC_029",
+    "org_id": "Org_13",
+    "year": 2019,
+    "category": "routine",
+    "title": "Org_13 Routine Notice (2019)",
+    "text": "Org_13 hosted its annual general meeting online in 2019 using its existing investor portal."
+  },
+  {
+    "doc_id": "DOC_030",
+    "org_id": "Org_14",
+    "year": 2020,
+    "category": "routine",
+    "title": "Org_14 Routine Notice (2020)",
+    "text": "Org_14 published its routine quarterly earnings calendar in 2020 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_031",
+    "org_id": "Org_15",
+    "year": 2021,
+    "category": "routine",
+    "title": "Org_15 Routine Notice (2021)",
+    "text": "Org_15 maintained steady editorial cadence on its corporate blog throughout 2021."
+  },
+  {
+    "doc_id": "DOC_032",
+    "org_id": "Org_16",
+    "year": 2022,
+    "category": "routine",
+    "title": "Org_16 Routine Notice (2022)",
+    "text": "Org_16 renewed its standard web hosting and accessibility compliance certificate in 2022."
+  },
+  {
+    "doc_id": "DOC_033",
+    "org_id": "Org_17",
+    "year": 2023,
+    "category": "routine",
+    "title": "Org_17 Routine Notice (2023)",
+    "text": "Org_17 hosted its annual general meeting online in 2023 using its existing investor portal."
+  },
+  {
+    "doc_id": "DOC_034",
+    "org_id": "Org_18",
+    "year": 2024,
+    "category": "routine",
+    "title": "Org_18 Routine Notice (2024)",
+    "text": "Org_18 published its routine quarterly earnings calendar in 2024 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_035",
+    "org_id": "Org_19",
+    "year": 2025,
+    "category": "routine",
+    "title": "Org_19 Routine Notice (2025)",
+    "text": "Org_19 maintained steady editorial cadence on its corporate blog throughout 2025."
+  },
+  {
+    "doc_id": "DOC_036",
+    "org_id": "Org_20",
+    "year": 2016,
+    "category": "routine",
+    "title": "Org_20 Routine Notice (2016)",
+    "text": "Org_20 renewed its standard web hosting and accessibility compliance certificate in 2016."
+  },
+  {
+    "doc_id": "DOC_037",
+    "org_id": "Org_21",
+    "year": 2017,
+    "category": "routine",
+    "title": "Org_21 Routine Notice (2017)",
+    "text": "Org_21 hosted its annual general meeting online in 2017 using its existing investor portal."
+  },
+  {
+    "doc_id": "DOC_038",
+    "org_id": "Org_22",
+    "year": 2018,
+    "category": "routine",
+    "title": "Org_22 Routine Notice (2018)",
+    "text": "Org_22 published its routine quarterly earnings calendar in 2018 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_039",
+    "org_id": "Org_23",
+    "year": 2019,
+    "category": "routine",
+    "title": "Org_23 Routine Notice (2019)",
+    "text": "Org_23 maintained steady editorial cadence on its corporate blog throughout 2019."
+  },
+  {
+    "doc_id": "DOC_040",
+    "org_id": "Org_24",
+    "year": 2020,
+    "category": "routine",
+    "title": "Org_24 Routine Notice (2020)",
+    "text": "Org_24 renewed its standard web hosting and accessibility compliance certificate in 2020."
+  },
+  {
+    "doc_id": "DOC_041",
+    "org_id": "Org_25",
+    "year": 2021,
+    "category": "routine",
+    "title": "Org_25 Routine Notice (2021)",
+    "text": "Org_25 hosted its annual general meeting online in 2021 using its existing investor portal."
+  },
+  {
+    "doc_id": "DOC_042",
+    "org_id": "Org_26",
+    "year": 2022,
+    "category": "routine",
+    "title": "Org_26 Routine Notice (2022)",
+    "text": "Org_26 published its routine quarterly earnings calendar in 2022 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_043",
+    "org_id": "Org_27",
+    "year": 2023,
+    "category": "routine",
+    "title": "Org_27 Routine Notice (2023)",
+    "text": "Org_27 maintained steady editorial cadence on its corporate blog throughout 2023."
+  },
+  {
+    "doc_id": "DOC_044",
+    "org_id": "Org_28",
+    "year": 2024,
+    "category": "routine",
+    "title": "Org_28 Routine Notice (2024)",
+    "text": "Org_28 renewed its standard web hosting and accessibility compliance certificate in 2024."
+  },
+  {
+    "doc_id": "DOC_045",
+    "org_id": "Org_29",
+    "year": 2025,
+    "category": "routine",
+    "title": "Org_29 Routine Notice (2025)",
+    "text": "Org_29 hosted its annual general meeting online in 2025 using its existing investor portal."
+  },
+  {
+    "doc_id": "DOC_046",
+    "org_id": "Org_30",
+    "year": 2016,
+    "category": "routine",
+    "title": "Org_30 Routine Notice (2016)",
+    "text": "Org_30 published its routine quarterly earnings calendar in 2016 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_047",
+    "org_id": "Org_31",
+    "year": 2017,
+    "category": "routine",
+    "title": "Org_31 Routine Notice (2017)",
+    "text": "Org_31 maintained steady editorial cadence on its corporate blog throughout 2017."
+  },
+  {
+    "doc_id": "DOC_048",
+    "org_id": "Org_32",
+    "year": 2018,
+    "category": "routine",
+    "title": "Org_32 Routine Notice (2018)",
+    "text": "Org_32 renewed its standard web hosting and accessibility compliance certificate in 2018."
+  },
+  {
+    "doc_id": "DOC_049",
+    "org_id": "Org_33",
+    "year": 2019,
+    "category": "routine",
+    "title": "Org_33 Routine Notice (2019)",
+    "text": "Org_33 hosted its annual general meeting online in 2019 using its existing investor portal."
+  },
+  {
+    "doc_id": "DOC_050",
+    "org_id": "Org_34",
+    "year": 2020,
+    "category": "routine",
+    "title": "Org_34 Routine Notice (2020)",
+    "text": "Org_34 published its routine quarterly earnings calendar in 2020 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_051",
+    "org_id": "Org_35",
+    "year": 2021,
+    "category": "routine",
+    "title": "Org_35 Routine Notice (2021)",
+    "text": "Org_35 maintained steady editorial cadence on its corporate blog throughout 2021."
+  },
+  {
+    "doc_id": "DOC_052",
+    "org_id": "Org_36",
+    "year": 2022,
+    "category": "routine",
+    "title": "Org_36 Routine Notice (2022)",
+    "text": "Org_36 renewed its standard web hosting and accessibility compliance certificate in 2022."
+  },
+  {
+    "doc_id": "DOC_053",
+    "org_id": "Org_37",
+    "year": 2023,
+    "category": "routine",
+    "title": "Org_37 Routine Notice (2023)",
+    "text": "Org_37 hosted its annual general meeting online in 2023 using its existing investor portal."
+  },
+  {
+    "doc_id": "DOC_054",
+    "org_id": "Org_38",
+    "year": 2024,
+    "category": "routine",
+    "title": "Org_38 Routine Notice (2024)",
+    "text": "Org_38 published its routine quarterly earnings calendar in 2024 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_055",
+    "org_id": "Org_39",
+    "year": 2025,
+    "category": "routine",
+    "title": "Org_39 Routine Notice (2025)",
+    "text": "Org_39 maintained steady editorial cadence on its corporate blog throughout 2025."
+  },
+  {
+    "doc_id": "DOC_056",
+    "org_id": "Org_40",
+    "year": 2016,
+    "category": "routine",
+    "title": "Org_40 Routine Notice (2016)",
+    "text": "Org_40 renewed its standard web hosting and accessibility compliance certificate in 2016."
+  },
+  {
+    "doc_id": "DOC_057",
+    "org_id": "Org_41",
+    "year": 2017,
+    "category": "routine",
+    "title": "Org_41 Routine Notice (2017)",
+    "text": "Org_41 hosted its annual general meeting online in 2017 using its existing investor portal."
+  },
+  {
+    "doc_id": "DOC_058",
+    "org_id": "Org_42",
+    "year": 2018,
+    "category": "routine",
+    "title": "Org_42 Routine Notice (2018)",
+    "text": "Org_42 published its routine quarterly earnings calendar in 2018 with no major structural changes to its digital estate."
+  },
+  {
+    "doc_id": "DOC_059",
+    "org_id": "Org_43",
+    "year": 2019,
+    "category": "routine",
+    "title": "Org_43 Routine Notice (2019)",
+    "text": "Org_43 maintained steady editorial cadence on its corporate blog throughout 2019."
+  },
+  {
+    "doc_id": "DOC_060",
+    "org_id": "Org_44",
+    "year": 2020,
+    "category": "routine",
+    "title": "Org_44 Routine Notice (2020)",
+    "text": "Org_44 renewed its standard web hosting and accessibility compliance certificate in 2020."
+  }
+]
